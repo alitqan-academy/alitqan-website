@@ -127,13 +127,27 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
  .phone{font-size:24px}
 }
 
+
+/* Admission form */
+.admission{background:linear-gradient(180deg,#fbfaf7,#f4f0e5)}
+.admission-card{max-width:780px;margin:auto;background:#fff;border:1px solid #e7ddc7;border-radius:26px;padding:34px;box-shadow:0 22px 60px rgba(17,48,36,.08)}
+.admission-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.admission-field{display:flex;flex-direction:column;gap:7px}
+.admission-field.full{grid-column:1/-1}
+.admission-field label{font-weight:600;color:var(--green)}
+.admission-field input,.admission-field select{width:100%;min-height:48px;border:1px solid #dcd7ca;border-radius:11px;padding:10px 13px;font:inherit;color:var(--ink);background:#fff}
+.admission-field input:focus,.admission-field select:focus{outline:2px solid rgba(216,184,111,.45);border-color:#c7a85e}
+.admission-submit{border:0;cursor:pointer;font:inherit;font-weight:700;margin-top:20px}
+.admission-note{font-size:14px;color:var(--muted);margin:12px 0 0}
+@media(max-width:520px){.admission-card{padding:24px 18px}.admission-grid{grid-template-columns:1fr}.admission-field.full{grid-column:auto}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="mark">ٱ</span><span>আল-ইতক্বান<small>ONLINE ISLAMIC ACADEMY</small></span></a>
 <nav><a href="#about">আমাদের পরিচয়</a><a href="#courses">কোর্সসমূহ</a><a href="#method">শিক্ষাপদ্ধতি</a><a href="#branches">শাখাসমূহ</a><a href="#contact">যোগাযোগ</a></nav>
-<a class="nav-cta" href="#contact">ভর্তি / যোগাযোগ</a>
+<a class="nav-cta" href="#admission">ভর্তি / যোগাযোগ</a>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
@@ -164,7 +178,83 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 <section id="branches"><div class="wrap"><div class="section-head"><div class="kicker">OUR BRANCHES</div><h2>শাখাসমূহ</h2></div><div class="branches">
 <div class="branch boys"><strong>🟢 বালক শাখা</strong></div><div class="branch girls"><strong>🟣 বালিকা শাখা</strong></div>
 </div></div></section>
+
+<section class="admission" id="admission">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="kicker">ADMISSION FORM</div>
+   <h2>ভর্তি আবেদন করুন</h2>
+   <p>নিচের তথ্যগুলো পূরণ করে WhatsApp-এর মাধ্যমে আবেদন পাঠান</p>
+  </div>
+  <div class="admission-card">
+   <form id="admissionForm">
+    <div class="admission-grid">
+     <div class="admission-field">
+      <label for="studentName">শিক্ষার্থীর নাম</label>
+      <input id="studentName" name="studentName" type="text" required placeholder="শিক্ষার্থীর পূর্ণ নাম">
+     </div>
+     <div class="admission-field">
+      <label for="guardianName">অভিভাবকের নাম</label>
+      <input id="guardianName" name="guardianName" type="text" required placeholder="অভিভাবকের নাম">
+     </div>
+     <div class="admission-field">
+      <label for="mobile">মোবাইল নম্বর</label>
+      <input id="mobile" name="mobile" type="tel" inputmode="tel" required placeholder="01XXXXXXXXX">
+     </div>
+     <div class="admission-field">
+      <label for="age">বয়স</label>
+      <input id="age" name="age" type="number" min="3" max="100" required placeholder="বয়স">
+     </div>
+     <div class="admission-field">
+      <label for="course">পছন্দের কোর্স</label>
+      <select id="course" name="course" required>
+       <option value="">কোর্স নির্বাচন করুন</option>
+       <option>নূরানী মাকতাব</option>
+       <option>বিশুদ্ধ কুরআন তিলাওয়াত ও তাজবীদ</option>
+       <option>মাদানী নেসাব – প্রথম বর্ষ (ব্যাচ)</option>
+       <option>মাদানী নেসাব – প্রথম বর্ষ (একক/ওয়ান টু ওয়ান)</option>
+       <option>ফরযে আইন</option>
+      </select>
+     </div>
+     <div class="admission-field">
+      <label for="branch">শাখা</label>
+      <select id="branch" name="branch" required>
+       <option value="">শাখা নির্বাচন করুন</option>
+       <option>বালক শাখা</option>
+       <option>বালিকা শাখা</option>
+      </select>
+     </div>
+    </div>
+    <button class="btn btn-primary admission-submit" type="submit">WhatsApp-এ ভর্তি আবেদন পাঠান</button>
+    <p class="admission-note">Submit করলে WhatsApp খুলবে। তথ্য যাচাই করে Send চাপলেই আবেদন পাঠানো হবে।</p>
+   </form>
+  </div>
+ </div>
+</section>
+
 <section class="contact" id="contact"><div class="wrap"><div class="contact-card"><div class="kicker">GET IN TOUCH</div><h2>ভর্তি ও বিস্তারিত জানতে যোগাযোগ করুন</h2><p>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</p><div class="phone">01886308161</div><a class="btn btn-primary" href="https://wa.me/8801886308161" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a></div></div></section>
 </main>
 <footer><div class="wrap"><strong>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</strong><br>© 2026 All rights reserved.</div></footer>
+
+<script>
+document.getElementById('admissionForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+  const data = new FormData(form);
+  const message = [
+    'আল-ইতক্বান অনলাইন ইসলামিক একাডেমিতে ভর্তি আবেদন',
+    '',
+    'শিক্ষার্থীর নাম: ' + data.get('studentName'),
+    'অভিভাবকের নাম: ' + data.get('guardianName'),
+    'মোবাইল নম্বর: ' + data.get('mobile'),
+    'বয়স: ' + data.get('age'),
+    'পছন্দের কোর্স: ' + data.get('course'),
+    'শাখা: ' + data.get('branch')
+  ].join('\n');
+  const whatsappUrl = 'https://wa.me/8801886308161?text=' + encodeURIComponent(message);
+  window.open(whatsappUrl, '_blank', 'noopener');
+});
+</script>
+
 </body></html>
