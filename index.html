@@ -143,12 +143,44 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 @media(max-width:520px){.admission-card{padding:24px 18px}.admission-grid{grid-template-columns:1fr}.admission-field.full{grid-column:auto}}
 
 
-/* Original academy logo placements */
-.logo-hero{width:min(230px,68%);height:auto;max-height:230px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18))}
-.hero-art{flex-direction:column;gap:12px}
-.footer-brand{display:flex;align-items:center;justify-content:center;gap:16px}
-.logo-footer{width:54px;height:54px;object-fit:contain;flex:0 0 auto}
-@media(max-width:520px){.logo-hero{width:min(170px,65%);max-height:170px}.logo-footer{width:46px;height:46px}}
+/* Mobile and logo alignment refinements */
+.brand{min-width:0;flex:1;gap:10px}
+.brand span{min-width:0}
+.mark-image{display:block;width:64px;height:64px;max-width:64px;flex:0 0 64px;object-fit:contain}
+.nav-cta{white-space:nowrap;flex:0 0 auto;font-size:15px;padding:10px 15px;line-height:1.35}
+.hero-brand{position:relative;z-index:1;width:100%;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px}
+.logo-hero{display:block;width:min(190px,66%);height:auto;max-height:190px;object-fit:contain;flex:0 1 auto}
+.hero-art .art-caption{position:static;text-align:center;line-height:1.5;letter-spacing:2px;font-size:10px;margin:0}
+.logo-footer{display:block;width:52px;height:52px;object-fit:contain;flex:0 0 52px}
+.footer-brand{display:flex;align-items:center;justify-content:center;gap:13px}
+.footer-brand-copy{display:flex;flex-direction:column;align-items:flex-start;line-height:1.5}
+.footer-brand-copy small{font-size:10px;letter-spacing:1px;color:#cbd8d0}
+@media(max-width:800px){
+ .nav{gap:10px}
+ .brand{font-size:16px;gap:8px}
+ .mark-image{width:58px;height:58px;max-width:58px;flex-basis:58px}
+ .nav-cta{font-size:14px;padding:10px 12px}
+ .hero-art{min-height:250px}
+ .hero-brand{min-height:250px;padding:22px}
+ .logo-hero{width:min(175px,62%);max-height:175px}
+}
+@media(max-width:520px){
+ .nav{gap:8px;height:68px}
+ .brand{font-size:15px;line-height:1.2;gap:7px}
+ .brand small{font-size:9px;letter-spacing:.45px}
+ .mark-image{width:52px;height:52px;max-width:52px;flex-basis:52px}
+ .nav-cta{font-size:13px;padding:9px 10px;border-radius:10px}
+ .hero{padding:54px 0 58px}
+ .hero-grid{gap:28px}
+ h1{font-size:clamp(32px,8vw,39px);line-height:1.25}
+ .hero-art{min-height:220px}
+ .hero-brand{min-height:220px;padding:18px}
+ .logo-hero{width:min(155px,60%);max-height:155px}
+ .hero-art .art-caption{font-size:9px;letter-spacing:1.4px}
+ .hero-grid>div:first-child .btn{margin:0 7px 9px 0}
+ .footer-brand{gap:10px}
+ .logo-footer{width:44px;height:44px;flex-basis:44px}
+}
 
 </style>
 </head>
@@ -164,7 +196,7 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 <h1>ইলমের আলোয়<br>গড়ে উঠুক সুন্দর জীবন</h1>
 <p>কুরআন-হাদীস, আরবি ভাষা এবং দৈনন্দিন জীবনের ফরজ ফিকহ-মাসআলা শিক্ষার নির্ভরযোগ্য ডিজিটাল প্ল্যাটফর্ম।</p>
 <a class="btn btn-primary" href="#courses">কোর্সসমূহ দেখুন</a><a class="btn btn-outline" href="#contact">যোগাযোগ করুন</a></div>
-<div class="hero-art"><img class="logo-hero" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান মূল লোগো"><div class="art-caption">KNOWLEDGE • GUIDANCE • GROWTH</div></div>
+<div class="hero-art"><div class="hero-brand"><img class="logo-hero" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান একাডেমির মূল লোগো"><div class="art-caption">KNOWLEDGE • GUIDANCE • GROWTH</div></div></div>
 </div></section>
 <section class="intro" id="about"><div class="wrap"><div class="section-head"><div class="kicker">ABOUT THE ACADEMY</div><h2>আমাদের পরিচয়</h2></div><div class="intro-card">কুরআন-হাদীস, আরবি ভাষা এবং দৈনন্দিন জীবনের ফরজ ফিকহ-মাসআলা শিক্ষার নির্ভরযোগ্য ডিজিটাল প্ল্যাটফর্ম।</div></div></section>
 <section id="courses"><div class="wrap"><div class="section-head"><div class="kicker">OUR PROGRAMS</div><h2>কোর্সসমূহ</h2><p>প্রয়োজন ও স্তর অনুযায়ী সাজানো অনলাইন শিক্ষাক্রম</p></div>
@@ -243,7 +275,7 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 
 <section class="contact" id="contact"><div class="wrap"><div class="contact-card"><div class="kicker">GET IN TOUCH</div><h2>ভর্তি ও বিস্তারিত জানতে যোগাযোগ করুন</h2><p>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</p><div class="phone">01886308161</div><a class="btn btn-primary" href="https://wa.me/8801886308161" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a></div></div></section>
 </main>
-<footer><div class="wrap footer-brand"><img class="logo-footer" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান মূল লোগো"><div><strong>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</strong><br>© 2026 All rights reserved.</div></div></footer>
+<footer><div class="wrap"><div class="footer-brand"><img class="logo-footer" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান একাডেমির মূল লোগো"><div class="footer-brand-copy"><strong>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</strong><small>ONLINE ISLAMIC ACADEMY</small></div></div><div style="margin-top:14px">© 2026 All rights reserved.</div></div></footer>
 
 <script>
 document.getElementById('admissionForm').addEventListener('submit', function(event) {
