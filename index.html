@@ -142,6 +142,14 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 .admission-note{font-size:14px;color:var(--muted);margin:12px 0 0}
 @media(max-width:520px){.admission-card{padding:24px 18px}.admission-grid{grid-template-columns:1fr}.admission-field.full{grid-column:auto}}
 
+
+/* Original academy logo placements */
+.logo-hero{width:min(230px,68%);height:auto;max-height:230px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18))}
+.hero-art{flex-direction:column;gap:12px}
+.footer-brand{display:flex;align-items:center;justify-content:center;gap:16px}
+.logo-footer{width:54px;height:54px;object-fit:contain;flex:0 0 auto}
+@media(max-width:520px){.logo-hero{width:min(170px,65%);max-height:170px}.logo-footer{width:46px;height:46px}}
+
 </style>
 </head>
 <body>
@@ -156,7 +164,7 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 <h1>ইলমের আলোয়<br>গড়ে উঠুক সুন্দর জীবন</h1>
 <p>কুরআন-হাদীস, আরবি ভাষা এবং দৈনন্দিন জীবনের ফরজ ফিকহ-মাসআলা শিক্ষার নির্ভরযোগ্য ডিজিটাল প্ল্যাটফর্ম।</p>
 <a class="btn btn-primary" href="#courses">কোর্সসমূহ দেখুন</a><a class="btn btn-outline" href="#contact">যোগাযোগ করুন</a></div>
-<div class="hero-art"><div class="book">۞</div><div class="art-caption">KNOWLEDGE • GUIDANCE • GROWTH</div></div>
+<div class="hero-art"><img class="logo-hero" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান মূল লোগো"><div class="art-caption">KNOWLEDGE • GUIDANCE • GROWTH</div></div>
 </div></section>
 <section class="intro" id="about"><div class="wrap"><div class="section-head"><div class="kicker">ABOUT THE ACADEMY</div><h2>আমাদের পরিচয়</h2></div><div class="intro-card">কুরআন-হাদীস, আরবি ভাষা এবং দৈনন্দিন জীবনের ফরজ ফিকহ-মাসআলা শিক্ষার নির্ভরযোগ্য ডিজিটাল প্ল্যাটফর্ম।</div></div></section>
 <section id="courses"><div class="wrap"><div class="section-head"><div class="kicker">OUR PROGRAMS</div><h2>কোর্সসমূহ</h2><p>প্রয়োজন ও স্তর অনুযায়ী সাজানো অনলাইন শিক্ষাক্রম</p></div>
@@ -235,7 +243,7 @@ footer{background:#061c17;padding:32px 0;letter-spacing:.2px}
 
 <section class="contact" id="contact"><div class="wrap"><div class="contact-card"><div class="kicker">GET IN TOUCH</div><h2>ভর্তি ও বিস্তারিত জানতে যোগাযোগ করুন</h2><p>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</p><div class="phone">01886308161</div><a class="btn btn-primary" href="https://wa.me/8801886308161" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a></div></div></section>
 </main>
-<footer><div class="wrap"><strong>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</strong><br>© 2026 All rights reserved.</div></footer>
+<footer><div class="wrap footer-brand"><img class="logo-footer" src="alitqan-logo-original-1.png" alt="আল-ইতক্বান মূল লোগো"><div><strong>আল-ইতক্বান অনলাইন ইসলামিক একাডেমি</strong><br>© 2026 All rights reserved.</div></div></footer>
 
 <script>
 document.getElementById('admissionForm').addEventListener('submit', function(event) {
